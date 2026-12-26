@@ -9,5 +9,5 @@ export async function script(
       owner: "goodwithtech",
       repo: "dockle",
     });
-  return release.data.tag_name.replace("v", "");
+  return release.data.tag_name.replace(/^v/, "");
 }
