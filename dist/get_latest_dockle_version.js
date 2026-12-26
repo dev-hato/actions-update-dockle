@@ -6,5 +6,5 @@ async function script(github) {
         owner: "goodwithtech",
         repo: "dockle",
     });
-    return release.data.tag_name.replace("v", "");
+    return release.data.tag_name.replace(/^v/, "");
 }
