@@ -6,7 +6,6 @@
 ## 使い方
 
 `FIX_PR_TOKEN`には、対象リポジトリのContentsとPull requestsに書き込めるトークンを設定します。
-更新するブランチをチェックアウトしてからアクションを呼び出します。
 
 ```yaml
 on:
@@ -35,7 +34,7 @@ jobs:
 
 ## 開発
 
-[タグの取得処理](src/get_latest_dockle_version.ts)を変更したら、[配布ファイルの生成手順](.github/workflows/update-dist.yml)に従い、`npm ci`と`npx --no-install tsc`を実行してください。
+[タグの取得処理](src/get_latest_dockle_version.ts)を変更したら、`npm ci`と`npx --no-install tsc`で[配布ファイルを再生成](.github/workflows/update-dist.yml)します。
 
 [pre-commit](https://pre-commit.com/)の導入後、リポジトリのルートで`pre-commit install`を実行します。
 コミット時に[Gitleaks](.pre-commit-config.yaml)が認証情報の混入を検査します。
